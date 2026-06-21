@@ -1,0 +1,11 @@
+Simulation Tool : Icarus Verilog
+Waveform Viewer : GTKWave
+
+Simulation Status : PASS
+
+Test Cases:
+1. Auto Light Control - PASS
+2. Temperature Control - PASS
+3. Security Alarm - PASS
+4. Manual Override - PASS
+5. Energy Saving Mode - PASS

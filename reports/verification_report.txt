@@ -1,0 +1,19 @@
+Verification Summary
+
+motion = 1 and light_low = 1
+Result: light_ctrl = 1
+
+temp_high = 1
+Result: fan_ctrl = 1
+Result: ac_ctrl = 1
+
+security_mode = 1 and door_open = 1
+Result: alarm = 1
+
+manual_override = 1
+Result: Manual control active
+
+motion = 0
+Result: energy_save = 1
+
+Overall Result: PASS

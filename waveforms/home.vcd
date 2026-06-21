@@ -1,0 +1,135 @@
+$date
+	Sat Jun 20 22:26:52 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module smart_home_controller_tb $end
+$var wire 1 ! light_ctrl $end
+$var wire 1 " fan_ctrl $end
+$var wire 1 # energy_save $end
+$var wire 1 $ alarm $end
+$var wire 1 % ac_ctrl $end
+$var reg 1 & clk $end
+$var reg 1 ' door_open $end
+$var reg 1 ( light_low $end
+$var reg 1 ) manual_ac $end
+$var reg 1 * manual_fan $end
+$var reg 1 + manual_light $end
+$var reg 1 , manual_override $end
+$var reg 1 - motion $end
+$var reg 1 . rst $end
+$var reg 1 / security_mode $end
+$var reg 1 0 temp_high $end
+$scope module uut $end
+$var wire 1 & clk $end
+$var wire 1 ' door_open $end
+$var wire 1 ( light_low $end
+$var wire 1 ) manual_ac $end
+$var wire 1 * manual_fan $end
+$var wire 1 + manual_light $end
+$var wire 1 , manual_override $end
+$var wire 1 - motion $end
+$var wire 1 . rst $end
+$var wire 1 / security_mode $end
+$var wire 1 0 temp_high $end
+$var reg 1 % ac_ctrl $end
+$var reg 1 $ alarm $end
+$var reg 1 # energy_save $end
+$var reg 1 " fan_ctrl $end
+$var reg 1 ! light_ctrl $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+00
+0/
+1.
+0-
+0,
+0+
+0*
+0)
+0(
+0'
+0&
+0%
+0$
+0#
+0"
+0!
+$end
+#5000
+1&
+#10000
+0&
+#15000
+1&
+#20000
+0&
+1(
+1-
+0.
+#25000
+1!
+1&
+#30000
+0&
+#35000
+1&
+#40000
+0&
+10
+#45000
+1%
+1"
+1&
+#50000
+0&
+#55000
+1&
+#60000
+0&
+1'
+1/
+#65000
+1$
+1&
+#70000
+0&
+#75000
+1&
+#80000
+0&
+1*
+1+
+1,
+#85000
+0%
+1&
+#90000
+0&
+#95000
+1&
+#100000
+0&
+0-
+0,
+#105000
+1#
+1%
+0!
+1&
+#110000
+0&
+#115000
+1&
+#120000
+0&
